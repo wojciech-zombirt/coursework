@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<project source="3.9.0" version="1.0">
+  This file is intended to be loaded by Logisim-evolution v3.9.0(https://github.com/logisim-evolution/).
+
+  <lib desc="#Wiring" name="0"/>
+  <lib desc="#Gates" name="1"/>
+  <lib desc="#Plexers" name="2"/>
+  <lib desc="#I/O" name="5"/>
+  <lib desc="#Base" name="8"/>
+  <main name="main"/>
+  <options>
+    <a name="showgrid" val="true"/>
+    <a name="simulate" val="true"/>
+  </options>
+  <circuit name="main">
+    <a name="circuit" val="main"/>
+    <comp lib="8" loc="(470,24)" name="Text">
+      <a name="text" val="HW2 Problem 2 - elevator level on 7-segment display (common anode)  -  Wojciech Zombirt"/>
+      <a name="font" val="SansSerif bold 18"/>
+    </comp>
+    <comp lib="0" loc="(60,60)" name="Pin">
+      <a name="initial" val="0x1"/>
+      <a name="label" val="L0"/>
+    </comp>
+    <comp lib="0" loc="(60,90)" name="Pin">
+      <a name="initial" val="0x1"/>
+      <a name="label" val="L1"/>
+    </comp>
+    <comp lib="0" loc="(60,120)" name="Pin">
+      <a name="initial" val="0x1"/>
+      <a name="label" val="L2"/>
+    </comp>
+    <comp lib="0" loc="(60,150)" name="Pin">
+      <a name="initial" val="0x1"/>
+      <a name="label" val="L3"/>
+    </comp>
+    <comp lib="0" loc="(60,180)" name="Pin">
+      <a name="initial" val="0x1"/>
+      <a name="label" val="L4"/>
+    </comp>
+    <comp lib="0" loc="(60,210)" name="Pin">
+      <a name="initial" val="0x1"/>
+      <a name="label" val="L5"/>
+    </comp>
+    <comp lib="0" loc="(60,240)" name="Pin">
+      <a name="initial" val="0x1"/>
+      <a name="label" val="L6"/>
+    </comp>
+    <comp lib="0" loc="(60,270)" name="Pin">
+      <a name="initial" val="0x1"/>
+      <a name="label" val="L7"/>
+    </comp>
+    <comp lib="0" loc="(60,300)" name="Pin">
+      <a name="initial" val="0x1"/>
+      <a name="label" val="L8"/>
+    </comp>
+    <comp lib="0" loc="(60,330)" name="Pin">
+      <a name="initial" val="0x1"/>
+      <a name="label" val="L9"/>
+    </comp>
+    <comp lib="8" loc="(720,140)" name="Text">
+      <a name="text" val="L9 is not needed"/>
+      <a name="font" val="SansSerif plain 12"/>
+    </comp>
+    <comp lib="8" loc="(720,110)" name="Text">
+      <a name="text" val="sensors L0-L9: 0 = elevator is at this level"/>
+      <a name="font" val="SansSerif plain 12"/>
+    </comp>
+    <comp lib="1" loc="(480,390)" name="NAND Gate">
+    </comp>
+    <comp lib="1" loc="(480,460)" name="NAND Gate">
+    </comp>
+    <comp lib="1" loc="(480,540)" name="NAND Gate">
+      <a name="inputs" val="4"/>
+    </comp>
+    <comp lib="1" loc="(480,620)" name="NAND Gate">
+      <a name="inputs" val="3"/>
+    </comp>
+    <comp lib="1" loc="(470,710)" name="AND Gate">
+      <a name="inputs" val="4"/>
+    </comp>
+    <comp lib="1" loc="(480,790)" name="NAND Gate">
+      <a name="inputs" val="3"/>
+    </comp>
+    <comp lib="1" loc="(450,870)" name="NOT Gate">
+    </comp>
+    <comp lib="5" loc="(720,640)" name="7-Segment Display">
+      <a name="active" val="false"/>
+    </comp>
+    <comp lib="0" loc="(860,390)" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="label" val="b"/>
+    </comp>
+    <comp lib="0" loc="(860,460)" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="label" val="a"/>
+    </comp>
+    <comp lib="0" loc="(860,540)" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="label" val="f"/>
+    </comp>
+    <comp lib="0" loc="(860,620)" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="label" val="g"/>
+    </comp>
+    <comp lib="0" loc="(860,710)" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="label" val="e"/>
+    </comp>
+    <comp lib="0" loc="(860,790)" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="label" val="d"/>
+    </comp>
+    <comp lib="0" loc="(860,870)" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="label" val="c"/>
+    </comp>
+    <comp lib="0" loc="(750,940)" name="Constant">
+      <a name="facing" val="north"/>
+    </comp>
+    <comp lib="8" loc="(800,955)" name="Text">
+      <a name="text" val="dp = 1 (off)"/>
+      <a name="font" val="SansSerif plain 12"/>
+    </comp>
+    <comp lib="8" loc="(835,676)" name="Text">
+      <a name="text" val="common anode: lit on 0"/>
+      <a name="font" val="SansSerif plain 12"/>
+    </comp>
+    <comp lib="8" loc="(980,385)" name="Text">
+      <a name="text" val="b = NAND(L5,L6)"/>
+      <a name="font" val="SansSerif plain 12"/>
+    </comp>
+    <comp lib="8" loc="(980,455)" name="Text">
+      <a name="text" val="a = NAND(L1,L4)"/>
+      <a name="font" val="SansSerif plain 12"/>
+    </comp>
+    <comp lib="8" loc="(980,535)" name="Text">
+      <a name="text" val="f = NAND(L1,L2,L3,L7)"/>
+      <a name="font" val="SansSerif plain 12"/>
+    </comp>
+    <comp lib="8" loc="(980,615)" name="Text">
+      <a name="text" val="g = NAND(L0,L1,L7)"/>
+      <a name="font" val="SansSerif plain 12"/>
+    </comp>
+    <comp lib="8" loc="(980,705)" name="Text">
+      <a name="text" val="e = AND(L0,L2,L6,L8)"/>
+      <a name="font" val="SansSerif plain 12"/>
+    </comp>
+    <comp lib="8" loc="(980,785)" name="Text">
+      <a name="text" val="d = NAND(L1,L4,L7)"/>
+      <a name="font" val="SansSerif plain 12"/>
+    </comp>
+    <comp lib="8" loc="(980,865)" name="Text">
+      <a name="text" val="c = NOT(L2)"/>
+      <a name="font" val="SansSerif plain 12"/>
+    </comp>
+    <comp lib="8" loc="(560,990)" name="Text">
+      <a name="text" val="7 gates, 19 inputs, delay 1tp"/>
+      <a name="font" val="SansSerif plain 12"/>
+    </comp>
+    <wire from="(60,60)" to="(140,60)"/>
+    <wire from="(60,90)" to="(160,90)"/>
+    <wire from="(60,120)" to="(180,120)"/>
+    <wire from="(60,150)" to="(200,150)"/>
+    <wire from="(60,180)" to="(220,180)"/>
+    <wire from="(60,210)" to="(240,210)"/>
+    <wire from="(60,240)" to="(260,240)"/>
+    <wire from="(60,270)" to="(280,270)"/>
+    <wire from="(60,300)" to="(300,300)"/>
+    <wire from="(140,60)" to="(140,690)"/>
+    <wire from="(140,600)" to="(420,600)"/>
+    <wire from="(140,690)" to="(420,690)"/>
+    <wire from="(160,90)" to="(160,770)"/>
+    <wire from="(160,440)" to="(420,440)"/>
+    <wire from="(160,520)" to="(420,520)"/>
+    <wire from="(160,620)" to="(420,620)"/>
+    <wire from="(160,770)" to="(420,770)"/>
+    <wire from="(180,120)" to="(180,870)"/>
+    <wire from="(180,530)" to="(420,530)"/>
+    <wire from="(180,700)" to="(420,700)"/>
+    <wire from="(180,870)" to="(420,870)"/>
+    <wire from="(200,150)" to="(200,550)"/>
+    <wire from="(200,550)" to="(420,550)"/>
+    <wire from="(220,180)" to="(220,790)"/>
+    <wire from="(220,480)" to="(420,480)"/>
+    <wire from="(220,790)" to="(420,790)"/>
+    <wire from="(240,210)" to="(240,370)"/>
+    <wire from="(240,370)" to="(420,370)"/>
+    <wire from="(260,240)" to="(260,720)"/>
+    <wire from="(260,410)" to="(420,410)"/>
+    <wire from="(260,720)" to="(420,720)"/>
+    <wire from="(280,270)" to="(280,810)"/>
+    <wire from="(280,560)" to="(420,560)"/>
+    <wire from="(280,640)" to="(420,640)"/>
+    <wire from="(280,810)" to="(420,810)"/>
+    <wire from="(300,300)" to="(300,730)"/>
+    <wire from="(300,730)" to="(420,730)"/>
+    <wire from="(450,870)" to="(860,870)"/>
+    <wire from="(470,710)" to="(860,710)"/>
+    <wire from="(480,390)" to="(860,390)"/>
+    <wire from="(480,460)" to="(860,460)"/>
+    <wire from="(480,540)" to="(860,540)"/>
+    <wire from="(480,620)" to="(860,620)"/>
+    <wire from="(480,790)" to="(860,790)"/>
+    <wire from="(720,620)" to="(720,640)"/>
+    <wire from="(720,710)" to="(720,700)"/>
+    <wire from="(730,540)" to="(730,640)"/>
+    <wire from="(730,790)" to="(730,700)"/>
+    <wire from="(740,460)" to="(740,640)"/>
+    <wire from="(740,870)" to="(740,700)"/>
+    <wire from="(750,390)" to="(750,640)"/>
+    <wire from="(750,940)" to="(750,700)"/>
+  </circuit>
+</project>
